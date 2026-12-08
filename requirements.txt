@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+sentence-transformers
+google-genai
+python-dotenv
+plotly
+folium
+streamlit-folium
+SpeechRecognition
