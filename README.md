@@ -222,5 +222,8 @@ The project aims to connect citizen voices with data-driven public administratio
 **Developed as an AI-based public-interest project for citizen engagement and public opinion analysis.**
 ## Videos
 https://github.com/user-attachments/assets/160a144b-d62a-4abe-b014-2df670eb559e
+## Screenshot
+<img width="1920" height="1020" alt="Screenshot 2026-12-08 163046" src="https://github.com/user-attachments/assets/c05d7117-fcf4-48b2-85f1-4e39636dc34d" />
+
 
 
